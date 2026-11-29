@@ -54,7 +54,7 @@ window.POSTS = [
       "Die große Frage ist natürlich das Internet. Auf Fuerteventura und Lanzarote war es bei uns bisher meistens gut. Damit wir aber auch an abgelegenen Plätzen arbeiten können, haben wir ein Reise-Starlink dabei. Wie gut das funktioniert, erzählen wir euch dann von unterwegs.",
 
       { h: "Besucht uns!" },
-      "Wenn ihr Lust habt, uns auf den Kanaren zu besuchen, freuen wir uns natürlich riesig! Wo wir wann ungefähr sein wollen, seht ihr oben auf der Karte, wenn ihr auf „Route abspielen“ klickt. Am besten passt ein Besuch ab Ende Januar, dann sind wir auf Lanzarote oder Fuerteventura. Zwischen den beiden Inseln braucht die Fähre nur rund 30 Minuten, da sind wir ziemlich flexibel und kommen euch einfach entgegen. Sagt uns rechtzeitig Bescheid, dann planen wir das zusammen.",
+      "Und wer uns besuchen will: Wann wir ungefähr wo sind, wisst ihr jetzt ja, und auf der Karte oben könnt ihr es jederzeit nachschauen. Ab Februar auf Lanzarote oder Fuerteventura passt es super. Die beiden Inseln liegen nur rund 30 Minuten Fähre auseinander, da sind wir flexibel und kommen euch einfach entgegen. Sagt uns rechtzeitig Bescheid, wir freuen uns riesig auf euch!",
 
       { h: "Fragt uns was" },
       "Ihr wollt etwas wissen: zum Van, zur Fähre, zum Arbeiten unterwegs, zu den Inseln oder zu was auch immer? Schreibt uns einfach per WhatsApp. Eure Fragen sammeln wir und beantworten sie in den nächsten Berichten.",
