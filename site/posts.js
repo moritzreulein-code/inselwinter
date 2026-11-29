@@ -10,7 +10,7 @@ window.TRIP = {
     { name: "Teneriffa",     date: "2027-01-04",            at: [-16.55, 28.30], ferry: true, via: [[-9.6, 33.6]] },
     { name: "Gran Canaria",  date: "2027-01-15",            at: [-15.60, 27.96], ferry: true },
     { name: "Lanzarote",     date: "2027-01-25",            at: [-13.66, 29.04], ferry: true },
-    { name: "Fuerteventura", date: "2027-02-08",            at: [-14.02, 28.40], ferry: true }
+    { name: "Fuerteventura", date: "2027-02-22",            at: [-14.02, 28.40], ferry: true }
   ]
 };
 
