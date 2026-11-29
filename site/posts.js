@@ -50,7 +50,7 @@ window.POSTS = [
       ] },
 
       { h: "Arbeiten unterwegs" },
-      "Ganz Urlaub ist es nämlich nicht: Lena arbeitet auf den Kanaren zu 80 Prozent, und auch bei Moritz läuft einiges weiter. Wir sind selbst gespannt, wie sich das einpendelt, mit Videocalls am Vormittag und Surfen am Nachmittag, so zumindest der Plan.",
+      "Für uns sind die drei Monate, wie so oft, eine Mischung aus Arbeiten und Reisen: Wir arbeiten beide ganz normal weiter, Lena zu 80 Prozent und Moritz mit seinen Foto- und Videoprojekten. Wir sind selbst gespannt, wie sich das einpendelt, mit Videocalls am Vormittag und Surfen am Nachmittag, so zumindest der Plan.",
       "Die große Frage ist natürlich das Internet. Auf Fuerteventura und Lanzarote war es bei uns bisher meistens gut. Damit wir aber auch an abgelegenen Plätzen arbeiten können, haben wir ein Reise-Starlink dabei. Wie gut das funktioniert, erzählen wir euch dann von unterwegs.",
 
       { h: "Besucht uns!" },
