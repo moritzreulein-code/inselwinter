@@ -1,5 +1,5 @@
 // Offline: App-Dateien netz-zuerst, angesehene Kartenkacheln aus dem Speicher.
-const A='spots-app-4',T='spots-tiles-1',F=['./','index.html','leaflet.js','leaflet.css','data.js','islands.js','engine.js','light.js','app.js','icon.png','manifest.webmanifest'];
+const A='spots-app-6',T='spots-tiles-1',F=['./','index.html','leaflet.js','leaflet.css','data.js','islands.js','engine.js','light.js','app.js','icon.png','manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(A).then(c=>c.addAll(F.map(x=>new Request(x,{cache:'reload'})))));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('spots-')&&x!==A&&x!==T).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET')return;
