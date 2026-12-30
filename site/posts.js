@@ -28,7 +28,7 @@ window.POSTS = [
       {
         "imgs": [
           {
-            "src": "img/b2-selfie-abfahrt.jpg",
+            "src": "img/b2-selfie-abfahrt-2.jpg",
             "alt": "Lena und Moritz im Camper vor dem Haus, kurz vor der Abfahrt"
           },
           {
