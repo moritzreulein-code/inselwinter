@@ -39,7 +39,7 @@ window.POSTS = [
         "layout": "natural"
       },
       {
-        "h": "Croissant statt Autobahnraststätte"
+        "h": "Croissants an der Raststätte"
       },
       "Der Verkehr war eher so lala, aber immerhin haben wir es am ersten Tag bis nach Gouzon geschafft, auf einen kostenlosen Stellplatz mit Service und Klo. Damit lag schon mehr als die Hälfte der Strecke bis zu unserem ersten Ziel hinter uns.",
       "Am nächsten Morgen gab es direkt das erste französische Croissant und „deux petits cafés“. So muss ein Morgen in Frankreich beginnen, egal ob am Meer oder an der Autobahn. 😊 Danach ging es weiter über Bordeaux, bis wir schließlich in Euronat an der Atlantikküste angekommen sind.",
