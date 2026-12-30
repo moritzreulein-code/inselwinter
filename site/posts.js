@@ -150,7 +150,7 @@ window.POSTS = [
         "h": "Und dann: ab zur Fähre"
       },
       "Am 1. Januar starten wir in aller Früh, denn bis Cádiz liegen rund 1.300 Kilometer vor uns. Am 2. Januar geht es dort auf die Fähre nach Teneriffa.",
-      "Die Wettervorhersage für die Überfahrt ist aktuell noch nicht so prickelnd, aber wir werden sehen. Die Reiseapotheke ist jedenfalls prall gefüllt, damit wir uns notfalls ordentlich wegballern können. Wie an Silvester, nur eben einen Tag später. 😄",
+      "Die Wettervorhersage für die Überfahrt ist aktuell noch nicht so prickelnd, aber wir werden sehen. Die Reiseapotheke ist jedenfalls prall gefüllt, damit wir uns notfalls ordentlich wegballern können. Wie an Silvester, nur eben zwei Tage später. 😄",
       "Schön, wieder unterwegs zu sein! ❤️ Moritz & Lena"
     ]
   },
