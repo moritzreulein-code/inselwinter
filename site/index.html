@@ -101,7 +101,10 @@ h2.sec{font-size:15px;font-weight:600;margin:0}
 .gallery.lead button:first-child img,.gallery.odd button:last-child img{aspect-ratio:3/2}
 .gallery.lead.odd button:last-child:not(:first-child){grid-column:auto}
 .gallery.lead.odd button:last-child:not(:first-child) img{aspect-ratio:4/5}
-.gallery.n1 img{aspect-ratio:auto;height:auto}
+.gallery.n1 img,.gallery.n1.odd button:last-child img,.gallery.natural img,.gallery.natural button:first-child img,.gallery.natural.odd button:last-child img{aspect-ratio:auto;height:auto}
+.gallery.natural{display:flex;gap:10px;align-items:flex-start}
+.gallery.natural button{flex:1 1 0;min-width:0}
+.gallery.natural button:first-child,.gallery.natural.odd button:last-child{grid-column:auto}
 .gallery.lead:not(.odd) button:last-child:not(:first-child){grid-column:1 / -1}
 .gallery.lead:not(.odd) button:last-child:not(:first-child) img{aspect-ratio:3/2}
 .copy{justify-self:start;background:none;border:0;padding:0;cursor:pointer;font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
@@ -222,6 +225,11 @@ footer{border-top:1px solid var(--rule);padding:24px 0 40px;display:flex;justify
     </article>`;
   }).join("");
 
+  // Ungeschnittene Bilder nebeneinander: gleiche Höhe, Breite nach Seitenverhältnis
+  feed.querySelectorAll(".gallery.natural img").forEach(img=>{
+    const fit = ()=>{ if(img.naturalWidth) img.parentElement.style.flex = (img.naturalWidth/img.naturalHeight)+" 1 0"; };
+    img.complete ? fit() : img.addEventListener("load", fit);
+  });
   feed.addEventListener("click", async e=>{
     const b = e.target.closest(".copy"); if(!b) return;
     const url = location.href.split("#")[0] + "#" + b.dataset.id;

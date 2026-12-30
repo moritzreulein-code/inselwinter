@@ -4,8 +4,8 @@
 window.TRIP = {
   end: "2027-04-05", // Rückkehr (Platzhalter)
   stops: [
-    { name: "Ulm",           date: "2026-12-27",            at: [9.99, 48.40] },
-    { name: "Euronat",       date: "2026-12-28",            at: [-1.16, 45.40], via: [[4.8, 45.76]], note: "Silvester" },
+    { name: "Ulm",           date: "2026-12-27", fix: true, at: [9.99, 48.40] },
+    { name: "Euronat",       date: "2026-12-28", fix: true, at: [-1.16, 45.40], via: [[4.8, 45.76]], note: "Silvester" },
     { name: "Cádiz",         date: "2027-01-02", fix: true, at: [-6.29, 36.53], via: [[-3.7, 40.4]], note: "Fähre nach Teneriffa" },
     { name: "Teneriffa",     date: "2027-01-04",            at: [-16.55, 28.30], ferry: true, via: [[-9.6, 33.6]] },
     { name: "Gran Canaria",  date: "2027-01-15",            at: [-15.60, 27.96], ferry: true },
@@ -15,6 +15,145 @@ window.TRIP = {
 };
 
 window.POSTS = [
+  {
+    "id": "und-zack-unterwegs",
+    "date": "2026-12-30",
+    "place": "Euronat",
+    "title": "Und zack, sind wir unterwegs! 🚐",
+    "text": [
+      "Wie schnell die Zeit doch verfliegt! Weihnachtstrubel, Feiertage, Familie und Freunde treffen, packen … und schon war es Zeit aufzubrechen.",
+      "Am 27. Dezember sind wir für dieses Jahr ein letztes Mal im heimischen Bett aufgewacht. Draußen Regen, drinnen warm und gemütlich. Das nasse Wetter hat uns den Abschied ehrlich gesagt ein bisschen leichter gemacht.",
+      "Dann ging's an die letzten Vorbereitungen: Wohnung auf Vordermann bringen, Altpapier wegbringen, die letzten Sachen in den Camper räumen, Wasser auffüllen, Vesper schmieren und uns von unserer Wohnung verabschieden.",
+      "Knapp zehn Minuten saßen wir danach noch im Camper vor dem Haus und sind im Kopf alles durchgegangen: Haben wir wirklich alles erledigt? Alles eingepackt? Irgendwas vergessen? Ach, wird schon passen! Und dann ging's endlich los.",
+      {
+        "imgs": [
+          {
+            "src": "img/b2-selfie-abfahrt.jpg",
+            "alt": "Lena und Moritz im Camper vor dem Haus, kurz vor der Abfahrt"
+          },
+          {
+            "src": "img/b2-tankstelle.jpg",
+            "alt": "Nächtlicher Tankstopp, durchs Seitenfenster des Campers fotografiert"
+          }
+        ],
+        "layout": "natural"
+      },
+      {
+        "h": "Croissant statt Autobahnraststätte"
+      },
+      "Der Verkehr war eher so lala, aber immerhin haben wir es am ersten Tag bis nach Gouzon geschafft, auf einen kostenlosen Stellplatz mit Service und Klo. Damit lag schon mehr als die Hälfte der Strecke bis zu unserem ersten Ziel hinter uns.",
+      "Am nächsten Morgen gab es direkt das erste französische Croissant und „deux petits cafés“. So muss ein Morgen in Frankreich beginnen, egal ob am Meer oder an der Autobahn. 😊 Danach ging es weiter über Bordeaux, bis wir schließlich in Euronat an der Atlantikküste angekommen sind.",
+      {
+        "imgs": [
+          {
+            "src": "img/b2-van-haus.jpg",
+            "alt": "Der Camper vor dem Holzhaus in Euronat im Morgenlicht"
+          },
+          {
+            "src": "img/b2-haus-morgen.jpg",
+            "alt": "Das Holzhaus in Euronat zwischen Pinien im Sonnenaufgang"
+          }
+        ]
+      },
+      {
+        "h": "Geburtstag in Euronat"
+      },
+      "Dort haben uns Moritz' Eltern und die beiden Hunde mit Geburtstagskuchen und Girlande empfangen. Abends haben wir mit ein paar Gläsern Wein auf Lenas Geburtstag angestoßen und richtig fein gegessen. Leben wie Gott in Frankreich eben!",
+      {
+        "imgs": [
+          {
+            "src": "img/b2-fruehstueck.jpg",
+            "alt": "Geburtstagsfrühstück mit Blick in den Garten"
+          },
+          {
+            "src": "img/b2-girlande.jpg",
+            "alt": "Happy-Birthday-Girlande vor dem Fenster"
+          },
+          {
+            "src": "img/b2-hunde.jpg",
+            "alt": "Die beiden Hunde auf dem Bett"
+          },
+          {
+            "src": "img/b2-pinien.jpg",
+            "alt": "Pinien im Morgennebel mit Sonnenstrahlen"
+          }
+        ]
+      },
+      {
+        "h": "Tage am Atlantik"
+      },
+      "Jetzt genießen wir die Tage hier: Wir kaufen in der Markthalle in Soulac frische Sachen ein, kochen zusammen und genießen die Meeresluft.",
+      {
+        "imgs": [
+          {
+            "src": "img/b2-kaese-lena.jpg",
+            "alt": "Lena vor einem Käsestand in der Markthalle"
+          },
+          {
+            "src": "img/b2-montreal.jpg",
+            "alt": "Die Bäckerei Montréal sur Mer in Soulac"
+          },
+          {
+            "src": "img/b2-baeckerei.jpg",
+            "alt": "Ein älterer Herr in der Bäckerei, durchs Schaufenster fotografiert"
+          }
+        ],
+        "layout": "lead"
+      },
+      {
+        "imgs": [
+          {
+            "src": "img/b2-markt.jpg",
+            "alt": "Moritz' Eltern und Lena beim Einkaufen in Soulac"
+          },
+          {
+            "src": "img/b2-soulac.jpg",
+            "alt": "Spaziergang durch die Fußgängerzone von Soulac"
+          }
+        ]
+      },
+      {
+        "imgs": [
+          {
+            "src": "img/b2-fisch.jpg",
+            "alt": "Langustinen und Jakobsmuscheln auf Eis"
+          },
+          {
+            "src": "img/b2-kaese.jpg",
+            "alt": "Blick in die Käsetheke"
+          }
+        ],
+        "layout": "lead"
+      },
+      {
+        "imgs": [
+          {
+            "src": "img/b2-strand-selfie.jpg",
+            "alt": "Selfie am Strand mit Moritz' Eltern"
+          }
+        ]
+      },
+      "Morgen ist Silvester, und darauf freuen wir uns schon sehr. Nur das Wetter will noch mitfeiern: Heute Nacht soll hier ein ordentlicher Sturm aufziehen, der bis morgen Abend bleibt. Wir sind gespannt und hoffen, dass wir nicht wegfliegen! 🌬️",
+      {
+        "imgs": [
+          {
+            "src": "img/b2-van-strand.jpg",
+            "alt": "Der Camper am Strand im Nebel, Lena in der Tür"
+          },
+          {
+            "src": "img/b2-sandstrasse.jpg",
+            "alt": "Vom Wind verwehter Sand auf der Straße durch die Dünen"
+          }
+        ]
+      },
+      {
+        "h": "Und dann: ab zur Fähre"
+      },
+      "Am 1. Januar starten wir in aller Früh, denn bis Cádiz liegen rund 1.300 Kilometer vor uns. Am 2. Januar geht es dort auf die Fähre nach Teneriffa.",
+      "Die Wettervorhersage für die Überfahrt ist aktuell noch nicht so prickelnd, aber wir werden sehen. Die Reiseapotheke ist jedenfalls prall gefüllt, damit wir uns notfalls ordentlich wegballern können. Wie an Silvester, nur eben einen Tag später. 😄",
+      "Schön, wieder unterwegs zu sein! ❤️ Moritz & Lena"
+    ]
+  },
   {
     id: "bald-gehts-los",
     date: "2026-11-16",
