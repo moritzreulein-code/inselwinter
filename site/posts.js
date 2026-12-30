@@ -4,8 +4,8 @@
 window.TRIP = {
   end: "2027-04-05", // Rückkehr (Platzhalter)
   stops: [
-    { name: "Ulm",           date: "2026-12-27", fix: true, at: [9.99, 48.40] },
-    { name: "Euronat",       date: "2026-12-28", fix: true, at: [-1.16, 45.40], via: [[4.8, 45.76]], note: "Silvester" },
+    { name: "Ulm",           date: "2026-12-27",            at: [9.99, 48.40] },
+    { name: "Euronat",       date: "2026-12-28",            at: [-1.16, 45.40], via: [[4.8, 45.76]], note: "Silvester" },
     { name: "Cádiz",         date: "2027-01-02", fix: true, at: [-6.29, 36.53], via: [[-3.7, 40.4]], note: "Fähre nach Teneriffa" },
     { name: "Teneriffa",     date: "2027-01-04",            at: [-16.55, 28.30], ferry: true, via: [[-9.6, 33.6]] },
     { name: "Gran Canaria",  date: "2027-01-15",            at: [-15.60, 27.96], ferry: true },
@@ -15,27 +15,6 @@ window.TRIP = {
 };
 
 window.POSTS = [
-  {
-    id: "und-zack-unterwegs",
-    date: "2026-12-30",
-    place: "Euronat",
-    title: "Und zack, sind wir unterwegs! 🚐",
-    text: [
-      "Wie schnell die Zeit doch verfliegt! Weihnachtstrubel, Feiertage, Familie und Freunde treffen, packen … und schon war es Zeit aufzubrechen.",
-      "Am 27. Dezember sind wir für dieses Jahr ein letztes Mal im heimischen Bett aufgewacht. Draußen Regen, drinnen warm und gemütlich. Das nasse Wetter hat uns den Abschied ehrlich gesagt ein bisschen leichter gemacht.",
-      "Dann ging's an die letzten Vorbereitungen: Wohnung auf Vordermann bringen, Altpapier wegbringen, die letzten Sachen in den Camper räumen, Wasser auffüllen, Vesper schmieren und uns von unserer Wohnung verabschieden.",
-      "Knapp zehn Minuten saßen wir danach noch im Camper vor dem Haus und sind im Kopf alles durchgegangen: Haben wir wirklich alles erledigt? Alles eingepackt? Irgendwas vergessen? Ach, wird schon passen! Und dann ging's endlich los.",
-
-      { h: "Croissant statt Autobahnraststätte" },
-      "Der Verkehr war eher so lala, aber immerhin haben wir am ersten Tag schon mehr als die Hälfte der Strecke bis zu unserem ersten Ziel geschafft.",
-      "Am nächsten Morgen gab es direkt das erste französische Croissant und „deux petits cafés“. So muss ein Morgen in Frankreich beginnen, egal ob am Meer oder an der Autobahn. 😊 Danach ging es weiter über Bordeaux, bis wir schließlich in Euronat an der Atlantikküste angekommen sind.",
-
-      { h: "Geburtstag in Euronat" },
-      "Dort haben uns Moritz' Eltern und die beiden Hunde mit Geburtstagskuchen und Girlande empfangen. Abends haben wir mit ein paar Gläsern Wein auf Lenas Geburtstag angestoßen und richtig fein gegessen. Leben wie Gott in Frankreich eben!",
-      "Jetzt genießen wir ein paar entspannte Tage, die gemeinsame Zeit und die frische Meeresluft, lassen das Jahr gemütlich ausklingen und starten ganz entspannt ins neue. Am 1. Januar geht es dann weiter Richtung Cádiz in Südspanien.",
-      "Schön, wieder unterwegs zu sein! ❤️ Moritz & Lena"
-    ]
-  },
   {
     id: "bald-gehts-los",
     date: "2026-11-16",
